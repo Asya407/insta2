@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/imageLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_school"
+            android:contentDescription="Mezun Logosu"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Ad -->
+        <EditText
+            android:id="@+id/editTextAd"
+            android:hint="Ad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Soyad -->
+        <EditText
+            android:id="@+id/editTextSoyad"
+            android:hint="Soyad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Bölüm -->
+        <EditText
+            android:id="@+id/editTextBolum"
+            android:hint="Bölüm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Okul No -->
+        <EditText
+            android:id="@+id/editTextOkulNo"
+            android:hint="Okul No"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Şifre -->
+        <EditText
+            android:id="@+id/editTextSifre"
+            android:hint="Şifre"
+            android:inputType="textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Kayıt Butonu -->
+        <Button
+            android:id="@+id/buttonKaydol"
+            android:text="Kaydol"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#90ec53"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"/>
+    </LinearLayout>
+</ScrollView>

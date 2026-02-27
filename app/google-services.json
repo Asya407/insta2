@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "207827017269",
+    "project_id": "maunins-19848",
+    "storage_bucket": "maunins-19848.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207827017269:android:25e8cc20df204459309b7c",
+        "android_client_info": {
+          "package_name": "com.example.maunnstagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnUIiU-tkd3M--Rp2jPCRjLrfKStt3KTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207827017269:android:1ac90ebe687e6702309b7c",
+        "android_client_info": {
+          "package_name": "com.project_java.insta2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnUIiU-tkd3M--Rp2jPCRjLrfKStt3KTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
